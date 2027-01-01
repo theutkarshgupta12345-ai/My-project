@@ -160,3 +160,13 @@ MandiPulse models districts and mandis as a weighted graph:
 - **Nodes:** Villages, district centers, and mandis across Bihar.
 - **Edges:** Road distance (in km) between two points.
 - **Goal:** Find the shortest route and estimate transport cost so the farmer picks the mandi with the highest **net profit** (Selling Price - Transport Cost).
+# Net Profit Formula
+
+Net Profit = (Quantity in Quintals × Mandi Price per Quintal) - (Distance in km × Transport Rate per km)
+
+Example:
+- Wheat: 10 quintals
+- Mandi A: ₹2,400/q, 10 km away (₹20/km) → ₹24,000 - ₹200 = ₹23,800
+- Mandi B: ₹2,500/q, 80 km away (₹20/km) → ₹25,000 - ₹1,600 = ₹23,400
+
+Mandi A gives ₹400 more net profit despite a lower selling price.
