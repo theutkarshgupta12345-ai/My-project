@@ -123,3 +123,12 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
     "Vaishali", "West Champaran"
   ]
 }
+{
+  "region": "Bihar",
+  "categories": {
+    "grains": ["Rice (Dhan)", "Wheat (Gehu)", "Maize (Makka)"],
+    "pulses": ["Lentil (Masoor)", "Gram (Chana)", "Pigeon Pea (Arhar)"],
+    "vegetables": ["Potato (Aalu)", "Onion (Pyaaz)", "Tomato (Tamatar)", "Brinjal (Baingan)"],
+    "fruits": ["Litchi (Shahi)", "Mango (Aam)", "Banana (Kela)", "Guava (Amrood)"]
+  }
+}
