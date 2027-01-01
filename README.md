@@ -154,3 +154,9 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
     "net_profit": "Kul munafa (kharcha kat kar)"
   }
 }
+# Shortest-Path Routing (Dijkstra's Algorithm)
+
+MandiPulse models districts and mandis as a weighted graph:
+- **Nodes:** Villages, district centers, and mandis across Bihar.
+- **Edges:** Road distance (in km) between two points.
+- **Goal:** Find the shortest route and estimate transport cost so the farmer picks the mandi with the highest **net profit** (Selling Price - Transport Cost).
