@@ -1,3 +1,12 @@
+# Project Roadmap
+
+- [x] Initial concept and Design Thinking framework
+- [x] Interactive prototype and Google Site live embed
+- [x] Support plan for 5 regional Bihar languages
+- [ ] Live government API integration for daily mandi rates
+- [ ] Voice-assisted crop and price search
+- [ ] Offline-first PWA caching for low-network rural areas
+- [ ] Weather and cold-storage alert module
 # My-project
 Smart india # MandiPulse — Bihar Smart Mandi & Profit Finder
 
