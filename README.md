@@ -1,3 +1,13 @@
+# Frequently Asked Questions (FAQ)
+
+### Who is MandiPulse built for?
+Farmers, local traders, and agricultural stakeholders in Bihar.
+
+### How is the best mandi chosen?
+Not just by highest selling price—MandiPulse evaluates **net profit** after subtracting estimated transport costs based on route distance.
+
+### Which languages are planned/supported?
+Hindi, English, Bhojpuri, Bajjika, Maithili, Angika, and Magahi.
 # Project Roadmap
 
 - [x] Initial concept and Design Thinking framework
