@@ -1,3 +1,9 @@
+district,mandi,crop,price_per_quintal_inr,distance_km
+Muzaffarpur,Bazar Samiti,Wheat,2420,12
+Patna,Musallahpur Hat,Wheat,2580,75
+Sheohar,Sheohar Mandi,Rice,2180,8
+Sitamarhi,Sitamarhi Mandi,Maize,2090,32
+Darbhanga,Darbhanga Mandi,Litchi,8500,45
 # Frequently Asked Questions (FAQ)
 
 ### Who is MandiPulse built for?
