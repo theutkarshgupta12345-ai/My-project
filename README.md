@@ -170,3 +170,34 @@ Example:
 - Mandi B: ₹2,500/q, 80 km away (₹20/km) → ₹25,000 - ₹1,600 = ₹23,400
 
 Mandi A gives ₹400 more net profit despite a lower selling price.
+# Research & Design Thinking Notes
+
+- **Target Users:** Small and marginal farmers across 38 Bihar districts.
+- **Core Insight:** Farmers lose margin due to hidden transport expenses and lack of local-language price comparison.
+- **Next Validation:** Pitch prototype to E-Cell and gather feedback from local mandi vendors.
+# Research & Design Thinking Notes
+# Research & Design Thinking Notes
+
+- **Target Users:** Small and marginal farmers across 38 Bihar districts.
+- **Core Insight:** Farmers lose margin due to hidden transport expenses and lack of local-language price comparison.
+- **Next Validation:** Pitch prototype to E-Cell and gather feedback from local mandi vendors.
+# Glossary
+
+- **Mandi:** Regulated agricultural market where farmers sell produce.
+- **Quintal:** Standard weight unit equal to 100 kg.
+- **PWA:** Progressive Web App — a web app that behaves like a mobile app.
+- **Dijkstra's Algorithm:** Graph algorithm used to calculate the shortest path.
+# Changelog
+
+## v0.1.0 (January 2027)
+- Initialized `My-project` GitHub repository.
+- Added live MandiPulse Google Site link.
+- Added districts, crops, regional languages, and sample price datasets.
+- Documented routing logic, profit formula, and roadmap.
+# Changelog
+
+## v0.1.0 (January 2027)
+- Initialized `My-project` GitHub repository.
+- Added live MandiPulse Google Site link.
+- Added districts, crops, regional languages, and sample price datasets.
+- Documented routing logic, profit formula, and roadmap.
