@@ -80,3 +80,16 @@ Not just by highest selling price—MandiPulse evaluates **net profit** after su
 
 ### Which languages are planned/supported?
 Hindi, English, Bhojpuri, Bajjika, Maithili, Angika, and Magahi.
+# Contributing
+
+Contributions, suggestions, and district-level mandi data improvements are welcome.
+
+1. Fork this repository.
+2. Create a new branch (`git checkout -b feature/your-idea`).
+3. Commit your changes with a clear message.
+4. Open a Pull Request describing what you improved.
+.env
+.DS_Store
+node_modules/
+*.log
+*.tmp
