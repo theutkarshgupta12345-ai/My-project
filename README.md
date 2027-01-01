@@ -132,3 +132,19 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
     "fruits": ["Litchi (Shahi)", "Mango (Aam)", "Banana (Kela)", "Guava (Amrood)"]
   }
 }
+{
+  "supported_languages": [
+    "Hindi",
+    "English",
+    "Bhojpuri",
+    "Bajjika",
+    "Maithili",
+    "Angika",
+    "Magahi"
+  ],
+  "ui_labels": {
+    "search_crop": "Fasal khojein / फसल खोजें",
+    "nearest_mandi": "Sabse nazdeeki mandi",
+    "net_profit": "Kul munafa (kharcha kat kar)"
+  }
+}
