@@ -6,3 +6,39 @@ Smart india # MandiPulse — Bihar Smart Mandi & Profit Finder
 # MandiPulse — Bihar Smart Mandi & Profit Finder
 
 - Live Site: https://sites.google.com/view/mandipulsecompletebiharcropfai/full-page-embed
+
+# MandiPulse — Bihar Smart Mandi & Profit Finder
+
+A mobile-first agri-tech prototype designed to help farmers across all **38 districts of Bihar** compare crop prices, calculate net profit after transport costs, and find the best mandi route.
+
+## Live Demo
+- [MandiPulse Smart Mandi Site](https://sites.google.com/view/mandipulsecompletebiharcropfai/full-page-embed)
+
+## Key Highlights
+- Coverage of **38 Bihar districts** and **200+ agricultural commodities**
+- Shortest-path mandi routing using **Dijkstra's algorithm**
+- Net profit estimation (selling price minus transport cost)
+- Regional Bihar language support: **Bhojpuri, Bajjika, Maithili, Angika, and Magahi**
+
+# Problem Statement
+
+Farmers in Bihar often face three major challenges when selling their produce:
+
+1. **Lack of price transparency:** Local farmers rarely know real-time rate differences between nearby mandis.
+2. **Hidden transport costs:** A mandi offering a higher crop price can still result in lower net profit once distance and fuel/transport costs are included.
+3. **Language barriers:** Most digital agri-platforms are limited to English or formal Hindi, making them harder to use for rural farmers.
+# Core Features of MandiPulse
+
+- **Multi-District Mandi Comparison:** Compare rates across all 38 districts of Bihar.
+- **200+ Commodities:** Supports grains, vegetables, fruits, pulses, and cash crops.
+- **Profit Finder:** Calculates net expected return after factoring in travel distance and transport expense.
+- **Shortest-Path Routing:** Uses Dijkstra's algorithm to identify efficient mandi routes.
+- **Navigation Support:** Direct Google Maps links for reaching the selected mandi.
+- **Local Dialect Support:** Designed for Bhojpuri, Bajjika, Maithili, Angika, and Magahi speakers.
+# Tech Stack & Approach
+
+- **Frontend:** HTML, CSS, JavaScript (mobile-first Progressive Web App prototype)
+- **Routing Logic:** Dijkstra's Shortest-Path Algorithm
+- **Maps & Navigation:** Google Maps external route links
+- **Web Showcase:** Google Sites embed
+- **Version Control:** GitHub
